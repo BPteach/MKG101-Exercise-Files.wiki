@@ -1,1 +1,1 @@
-Welcome to the MKG101-Exercise-Files wiki!
+欢迎来到「 7 天成长计划」Wiki 页面，具体内容请点击右侧导航栏。
